@@ -1,0 +1,21 @@
+{
+  "name": "everfit-exporter",
+  "version": "0.1.0",
+  "description": "Local, read-only Everfit training history export for coaches and agents",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "bin": {
+    "everfit-export": "cli.js"
+  },
+  "scripts": {
+    "test": "node --test",
+    "start": "node cli.js"
+  },
+  "dependencies": {
+    "playwright": "1.66.1"
+  }
+}
