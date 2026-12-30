@@ -1,0 +1,10 @@
+node_modules/
+exports/
+everfit-exports/
+*.json
+!package.json
+!package-lock.json
+*.log
+.env*
+*.zip
+*.csv
